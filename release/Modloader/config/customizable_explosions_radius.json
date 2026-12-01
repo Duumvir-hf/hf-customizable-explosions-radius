@@ -1,0 +1,9 @@
+{
+  "enabled": true,
+  "verbose_logging": false,
+  "radius": null,
+  "falloff_exponent": null,
+  "damage_scale": null,
+  "visual_scale": null,
+  "ammo": {}
+}
